@@ -30,6 +30,16 @@
 
 ⚡️ Runs on $10 hardware with <10MB RAM: That's 99% less memory than OpenClaw and 98% cheaper than a Mac mini!
 
+### Build for 200micron
+
+To build for 200micron, run:
+```bash
+make build-linux-armv5te
+```
+
+Then transfer over USB shell or download using USB-C flashdrive.
+
+### LicheeRV Nano
 <table align="center">
   <tr align="center">
     <td align="center" valign="top">
